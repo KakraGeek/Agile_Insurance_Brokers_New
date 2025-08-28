@@ -1,0 +1,30 @@
+{
+  "name": "Generic Brand",
+  "logoPath": "brand/logo.png",
+  "paletteImagePath": "brand/colour_palette.png",
+  "colors": {
+    "primary": "#73103E",
+    "secondary": "#110273",
+    "accent": "#5246A6",
+    "muted": "#F2F2F2",
+    "foreground": "#110273",
+    "background": "#F2F2F2",
+    "destructive": "#ef4444",
+    "ring": "#73103E"
+  },
+  "radius": {
+    "base": "1rem",
+    "buttons": "1rem",
+    "cards": "1rem"
+  },
+  "shadows": {
+    "sm": "0 1px 2px rgba(0,0,0,0.05)",
+    "md": "0 4px 12px rgba(0,0,0,0.08)",
+    "lg": "0 10px 20px rgba(0,0,0,0.10)"
+  },
+  "typography": {
+    "display": "Inter",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  }
+}

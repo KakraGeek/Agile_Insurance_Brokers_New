@@ -1,0 +1,72 @@
+{
+  "track": "website-nextjs",
+  "trackDetails": {
+    "name": "Website (Next.js)",
+    "framework": "Next.js 14+ with App Router",
+    "features": ["SSR/SSG", "SEO optimization", "PWA install"],
+    "bestFor": "Content-heavy sites, SEO-critical applications"
+  },
+  "components": {
+    "uiTheming": {
+      "tailwindcss": true,
+      "shadcnui": true,
+      "cssVariables": true,
+      "storybook": false
+    },
+    "ormDatabase": {
+      "orm": "none",
+      "database": "none",
+      "migrations": false
+    },
+    "auth": {
+      "solution": "none"
+    },
+    "storageFiles": {
+      "solution": "none"
+    },
+    "payments": {
+      "solution": "none"
+    },
+    "deployment": {
+      "platform": "cpanel",
+      "notes": "Static build upload with .htaccess SPA fallback"
+    },
+    "testing": {
+      "unit": "jest",
+      "e2e": "playwright",
+      "linting": "eslint",
+      "formatting": "prettier",
+      "validation": "zod"
+    },
+    "analyticsMonitoring": {
+      "solution": "none"
+    }
+  },
+  "prdRequirements": {
+    "pages": [
+      "Home",
+      "About Us (Our Services, Our Products, Our Team)",
+      "Our Partners & Clients",
+      "Contact Us",
+      "Request a Quote (future)"
+    ],
+    "features": [
+      "Markdown content management",
+      "Navigation with dropdown for About Us subpages",
+      "Animations and parallax effects",
+      "Mobile-first responsive design",
+      "Static build deployment"
+    ],
+    "techStack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "ShadCN UI",
+      "ReUI",
+      "Lucide React",
+      "Framer Motion"
+    ]
+  },
+  "selectionsDate": "2024-12-19",
+  "notes": "UI components only for now, focusing on content presentation and user experience"
+}
